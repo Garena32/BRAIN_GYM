@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/Garena32/BRAIN_GYM/tree/master/0523-continuous-subarray-sum) |
 | [0624-maximum-distance-in-arrays](https://github.com/Garena32/BRAIN_GYM/tree/master/0624-maximum-distance-in-arrays) |
 | [0658-find-k-closest-elements](https://github.com/Garena32/BRAIN_GYM/tree/master/0658-find-k-closest-elements) |
+| [0875-koko-eating-bananas](https://github.com/Garena32/BRAIN_GYM/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Garena32/BRAIN_GYM/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/Garena32/BRAIN_GYM/tree/master/0881-boats-to-save-people) |
 | [1046-last-stone-weight](https://github.com/Garena32/BRAIN_GYM/tree/master/1046-last-stone-weight) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Garena32/BRAIN_GYM/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Garena32/BRAIN_GYM/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/Garena32/BRAIN_GYM/tree/master/0658-find-k-closest-elements) |
+| [0875-koko-eating-bananas](https://github.com/Garena32/BRAIN_GYM/tree/master/0875-koko-eating-bananas) |
 ## Bracket Sequences
 |  |
 | ------- |
