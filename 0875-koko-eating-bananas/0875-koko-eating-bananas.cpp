@@ -3,7 +3,7 @@ public:
     long long func(vector<int>&arr, int n, int k){
     long long total=0;
     for(int i=0;i<n;i++){
-        total += (arr[i] + k - 1) / k; 
+        total += (arr[i]%k == 0) ?  arr[i]/k : arr[i]/k + 1;
 
     }
     return total;
