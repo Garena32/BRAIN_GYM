@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/Garena32/BRAIN_GYM/tree/master/1267-count-servers-that-communicate) |
 | [1386-cinema-seat-allocation](https://github.com/Garena32/BRAIN_GYM/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Garena32/BRAIN_GYM/tree/master/1406-stone-game-iii) |
+| [1539-kth-missing-positive-number](https://github.com/Garena32/BRAIN_GYM/tree/master/1539-kth-missing-positive-number) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Garena32/BRAIN_GYM/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/Garena32/BRAIN_GYM/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Garena32/BRAIN_GYM/tree/master/1882-process-tasks-using-servers) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/Garena32/BRAIN_GYM/tree/master/0658-find-k-closest-elements) |
 | [0875-koko-eating-bananas](https://github.com/Garena32/BRAIN_GYM/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Garena32/BRAIN_GYM/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1539-kth-missing-positive-number](https://github.com/Garena32/BRAIN_GYM/tree/master/1539-kth-missing-positive-number) |
 ## Bracket Sequences
 |  |
 | ------- |
