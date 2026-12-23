@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Garena32/BRAIN_GYM/tree/master/0085-maximal-rectangle) |
 | [0134-gas-station](https://github.com/Garena32/BRAIN_GYM/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Garena32/BRAIN_GYM/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/Garena32/BRAIN_GYM/tree/master/0162-find-peak-element) |
 | [0322-coin-change](https://github.com/Garena32/BRAIN_GYM/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/Garena32/BRAIN_GYM/tree/master/0399-evaluate-division) |
 | [0410-split-array-largest-sum](https://github.com/Garena32/BRAIN_GYM/tree/master/0410-split-array-largest-sum) |
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Garena32/BRAIN_GYM/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Garena32/BRAIN_GYM/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Garena32/BRAIN_GYM/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/Garena32/BRAIN_GYM/tree/master/0162-find-peak-element) |
 | [0410-split-array-largest-sum](https://github.com/Garena32/BRAIN_GYM/tree/master/0410-split-array-largest-sum) |
 | [0658-find-k-closest-elements](https://github.com/Garena32/BRAIN_GYM/tree/master/0658-find-k-closest-elements) |
 | [0875-koko-eating-bananas](https://github.com/Garena32/BRAIN_GYM/tree/master/0875-koko-eating-bananas) |
