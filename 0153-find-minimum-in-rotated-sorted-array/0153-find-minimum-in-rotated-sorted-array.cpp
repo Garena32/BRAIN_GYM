@@ -4,7 +4,7 @@ public:
         int n = nums.size();
         int l=0, h=n-1;
 
-        int ans = -1;
+        int ans = 0;
 
         while(l<h){
             int m = (l+h)/2;
