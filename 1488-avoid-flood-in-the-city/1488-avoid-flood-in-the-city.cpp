@@ -2,7 +2,8 @@ class Solution {
 public:
     vector<int> avoidFlood(vector<int>& rains) {
         int n = rains.size();
-        vector<int> ans(n), zp;
+        vector<int> ans(n);
+        set<int> zp;
         map<int, int> mpp;
         // queue<int> q;
 
@@ -21,21 +22,21 @@ public:
         for(int i=0; i<n; i++){
             if(rains[i] == 0){
                 // zc++;
-                zp.push_back(i);
+                zp.insert(i);
             }
             else {
             //     mini = min(mini, rains[i]);
             //     maxi = max(maxi, rains[i]);
                 
                 if(mpp.find(rains[i])!=mpp.end()){
-                    if(zp.size() == 0) return vector<int>();
+                    if(zp.empty()) return vector<int>();
                     else {
                         int pos = mpp[rains[i]];
-                        int idx = upper_bound(zp.begin(), zp.end(), pos)-zp.begin();
-                        if(idx == zp.size()) return {};
+                        auto idx = zp.upper_bound(pos);
+                        if(idx==zp.end()) return {};
                         else {
-                            ans[zp[idx]] = rains[i];
-                            zp.erase(zp.begin() + idx);
+                            ans[*idx] = rains[i];
+                            zp.erase(idx);
                         }
                         mpp[rains[i]] =i;
                     }
@@ -56,7 +57,7 @@ public:
         // }
 
         for(int i : zp) ans[i] = 1;
-        
+
         return ans;
     }
 };
